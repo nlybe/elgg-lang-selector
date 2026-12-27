@@ -11,7 +11,7 @@ if (count($allowed) <= 1) {
 	return;
 }
 
-elgg_require_js('lang_selector/default');
+elgg_import_esm('lang_selector/default');
 
 // show text or flags
 // show text or flags
@@ -69,8 +69,7 @@ $selector = elgg_view('output/url', [
 	'text' => $toggle_text,
 	'href' => '#language-selector-popup',
 	'title' => elgg_echo('lang_selector:change'),
-	'rel' => 'popup',
-	'class' => 'language-selector-language-option language-selector-popup-trigger',
+	'class' => 'elgg-popup language-selector-language-option language-selector-popup-trigger',
 ]);
 
 $selector .= elgg_format_element('div', [

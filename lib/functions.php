@@ -22,7 +22,7 @@ function lang_selector_get_allowed_translations($output = "array") {
 		}
 	} 
 	else {
-		$allowed = string_to_tag_array($configured_allowed);
+		$allowed = elgg_string_to_array($configured_allowed);
 	}
 
 	if ($output === "string") {
@@ -47,7 +47,7 @@ function lang_selector_set_logged_out_user_language() {
 		$new_lang = $_COOKIE['client_language'];
 	} else {
 		// error_log("1111111");
-		$browserlang = substr($_SERVER['HTTP_ACCEPT_LANGUAGE'], 0, 2);
+		$browserlang = substr($_SERVER['HTTP_ACCEPT_LANGUAGE'] ?? '', 0, 2);
 		
 		if (!empty($browserlang && elgg_get_plugin_setting("autodetect", "lang_selector") == "yes")) {
 			$new_lang = $browserlang;

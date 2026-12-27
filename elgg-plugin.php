@@ -5,6 +5,7 @@
  */
 
 use LangSelector\Elgg\Bootstrap;
+use LangSelector\JsData;
 
 require_once(dirname(__FILE__) . '/lib/events.php');
 require_once(dirname(__FILE__) . '/lib/functions.php');
@@ -12,7 +13,7 @@ require_once(dirname(__FILE__) . '/lib/functions.php');
 return [
 	'plugin' => [
         'name' => 'Language Selector',
-		'version' => '5.1.1',
+		'version' => '6.2',
 		'dependencies' => [
 			'translation_editor' => [
 				'must_be_active' => false,
@@ -27,6 +28,11 @@ return [
 		'ready' => [
 			'system' => [
 				'lang_selector_pagesetup' => [],
+			],
+		],
+		'elgg.data' => [
+			'page' => [
+				JsData::class => [],
 			],
 		],
 		'register' => [
