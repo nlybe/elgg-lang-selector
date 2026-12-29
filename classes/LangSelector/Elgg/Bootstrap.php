@@ -14,13 +14,6 @@ class Bootstrap extends DefaultPluginBootstrap {
 	const HANDLERS = [];	
 	
 	/**
-	 * {@inheritdoc}
-	 */
-	public function init() {
-		$this->initViews();
-	}
-
-	/**
 	 * Executed during 'plugin_boot:before', 'system' event
 	 *
 	 * Allows the plugin to register handlers for 'plugin_boot', 'system' and 'init', 'system' events,
@@ -31,7 +24,6 @@ class Bootstrap extends DefaultPluginBootstrap {
 	public function boot() {
 
 		lang_selector_set_logged_out_user_language();
-		elgg_extend_view("css/elgg", "lang_selector/css/site");
 
 		if (LangSelectorOptions::isLangRewriteURLEnabled())	{ 
 			$default_lang = elgg_get_config('language');
@@ -43,18 +35,6 @@ class Bootstrap extends DefaultPluginBootstrap {
 				}
 			}
 		}
-	}
-
-	/**
-	 * Init views
-	 *
-	 * @return void
-	 */
-	protected function initViews() {
-
-		// register settings js
-		elgg_register_simplecache_view('lang_selector/settings.js');
-		
 	}
 
 }

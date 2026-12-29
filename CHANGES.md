@@ -1,5 +1,12 @@
 # Change Log
 
+## 6.2 (Dec 2026)
+
+- Upgraded for Elgg 6.x compatibility (requires PHP 8.1 or later); Elgg 5.x is no longer supported
+- JavaScript moved from RequireJS to an ES module
+- Fixed the dropdown selector popup
+- Fixed warning for requests without an Accept-Language header
+
 ## 5.1.1 (May 2024)
 
 - Fixed issue for deprecated function

@@ -1,6 +1,6 @@
 # Language Selector
 
-![Elgg 5.0](https://img.shields.io/badge/Elgg-5.0-orange.svg?style=flat-square)
+![Elgg 6.0](https://img.shields.io/badge/Elgg-6.0-orange.svg?style=flat-square)
 
 Provides a language selector view to use in your themes.
 
@@ -13,7 +13,7 @@ This plugin based on [Language Selector by ColdTrick](https://github.com/ColdTri
 ## Features
 
 - display flags for "Allowed languages" as have been checked in Site Settings
-- language_selector/default view to use in themes
+- lang_selector/default view to use in themes
 - handles translation preferences for logged in (user preferences) AND non logged in users (cookies)
 - incorporated autodetection of browser language (only for non logged in users)	
 - language selector display country codes or flags
@@ -21,6 +21,6 @@ This plugin based on [Language Selector by ColdTrick](https://github.com/ColdTri
 
 ## Notes
 
-* To add a language selector in a custom position, use ``elgg_view('language_selector/default')``
-* To display a language selector with a dropdown, use ``elgg_view('language_selector/dropdown')``
-* To add a custom language icon or replace an existing one, add an image file (svg, jpg, png, gif) in your plugin under `/views/default/language_selector/flags/$language_code.$ext`.
+* To add a language selector in a custom position, use ``elgg_view('lang_selector/default')``
+* To display a language selector with a dropdown, use ``elgg_view('lang_selector/dropdown')``
+* To add a custom language icon or replace an existing one, add an image file (svg, jpg, png, gif) in your plugin under `/views/default/lang_selector/flags/$language_code.$ext`.

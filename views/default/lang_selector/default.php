@@ -11,7 +11,7 @@ if (count($allowed) <= 1) {
 	return;
 }
 
-elgg_require_js('lang_selector/default');
+elgg_import_esm('lang_selector/default');
 
 // show text or flags
 $show_flags = true;
