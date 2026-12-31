@@ -1,5 +1,9 @@
 # Change Log
 
+## 7.3 (Dec 2026)
+
+- Upgraded for Elgg 7.x compatibility (requires PHP 8.3); Elgg 6.x is no longer supported
+
 ## 6.2 (Dec 2026)
 
 - Upgraded for Elgg 6.x compatibility (requires PHP 8.1 or later); Elgg 5.x is no longer supported

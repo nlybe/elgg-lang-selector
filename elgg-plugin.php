@@ -13,7 +13,7 @@ require_once(dirname(__FILE__) . '/lib/functions.php');
 return [
 	'plugin' => [
         'name' => 'Language Selector',
-		'version' => '6.2',
+		'version' => '7.3',
 		'dependencies' => [
 			'translation_editor' => [
 				'must_be_active' => false,
